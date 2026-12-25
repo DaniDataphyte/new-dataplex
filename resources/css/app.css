@@ -1,0 +1,117 @@
+:root {
+    --navy: #274472;
+    --action: #3376b2;
+    --selection: #96c8f6;
+    --support: #c3e0e5;
+    --border: #d2dce6;
+    --muted: #495d73;
+    --wash: #f2f6fa;
+}
+:root{font-family:"Nunito", sans-serif;color:var(--navy);background:#fff;font-size:15px}*{box-sizing:border-box}body{margin:0}header{background:#fff;color:var(--navy);border-bottom:1px solid var(--border)}.bar,main{max-width:1180px;margin:auto;padding:0 clamp(18px,4vw,56px)}.bar{display:flex;align-items:center;gap:17px;height:68px;font-size:14px}.brand{font:700 30px "Nunito", sans-serif;color:white;text-decoration:none;letter-spacing:-1.5px}.bar .quiet:hover{color:white;background:var(--navy)}.divider{height:20px;border-left:1px solid var(--selection)}.logout{margin-left:auto}.quiet{background:transparent;color:var(--navy);border:1px solid var(--selection);padding:6px 13px}.heading,.meta,.item,.fields{display:flex;gap:20px;align-items:center;justify-content:space-between}.heading{margin:25px 0}.kicker,small{font-size:12px;font-weight:600;letter-spacing:.03em}.kicker{color:var(--action);text-transform:uppercase;margin-bottom:9px}h1,h2,h3{line-height:1.14;margin:0 0 12px}h1{font:700 clamp(33px,4vw,53px)/1.1 "Nunito", sans-serif;letter-spacing:-.03em;overflow-wrap:anywhere}h2{font:700 25px "Nunito", sans-serif}h3{font:600 19px "Nunito", sans-serif}main{padding-top:25px;padding-bottom:50px}p{line-height:1.5;color:var(--muted)}.intro{font-size:16px}.panel,.signin{background:#fff;border:1px solid var(--border);border-radius:10px;padding:clamp(18px,2.6vw,30px);margin:18px 0}.signin{max-width:460px;margin:7vh auto}.panel form{max-width:740px}.fields>*{flex:1;min-width:0}.meta{justify-content:flex-start;align-items:flex-start;flex-wrap:wrap;border-block:1px solid var(--border);padding:16px 0;gap:24px 48px}.meta small,.item small{display:block;color:var(--muted);margin-bottom:5px}.tag,.count{border-radius:20px;background:var(--support);padding:4px 10px;font:600 12px "Nunito", sans-serif;color:var(--navy)}.columns{display:grid;grid-template-columns:1fr 1fr;gap:18px}.columns>*{min-width:0}.item{padding:14px 0;border-bottom:1px solid var(--border);text-decoration:none;overflow-wrap:anywhere}.item small{margin:5px 0 0}a{color:var(--action)}label{display:block;font-weight:600;font-size:13px;margin:13px 0}input,select,textarea{display:block;font:inherit;font-weight:400;width:100%;padding:10px;border-radius:5px;border:1px solid #8092a8;margin-top:6px;background:#fff;color:var(--navy)}input[type=color]{padding:3px;width:65px;height:34px}button,.button{font:600 14px "Nunito", sans-serif;display:inline-block;border:0;text-decoration:none;border-radius:6px;padding:11px 18px;background:var(--action);color:white;cursor:pointer}button:hover,.button:hover{background:var(--navy)}.back{font-size:14px}.edition{margin:14px 0;padding:12px 0;border-top:1px solid var(--border)}.preview{border:1px solid var(--border);border-radius:6px;padding:15px}.preview small{display:block;color:var(--muted);margin-bottom:10px}.plot{height:270px}.error,.notice{padding:12px 18px;border-radius:6px;background:#f9e7df}.notice{background:var(--support)}.scroll{overflow:auto}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:9px 11px;border-bottom:1px solid var(--border)}thead{background:var(--wash)}label small{font-weight:400}textarea{font-family:monospace}article{margin:22px 0}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--action)}@media(max-width:700px){.columns{grid-template-columns:1fr;gap:0}.fields,.heading{align-items:stretch;flex-direction:column}.heading .button{align-self:flex-start}.fields{gap:0}.bar{gap:10px}.meta{gap:12px}.panel{margin:12px 0}}
+
+.studio-link{margin-left:auto;color:var(--action);text-decoration:none}
+.library-head{padding:clamp(24px,5vw,64px) 0 34px;border-bottom:1px solid var(--border)}
+.library-head h1{font-size:clamp(48px,7vw,84px)}
+.library-search{display:flex;align-items:center;gap:8px;max-width:600px;margin:20px 0 0}
+.library-search input{margin:0;min-width:0;padding:12px}
+.collection-title,.preview-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.collection-title,.collection-heading{margin:28px 0 16px}.collection-title h2{margin:0}
+.chart-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:18px}
+.chart-card{position:relative;max-width:550px;background:white;border:1px solid var(--border);border-radius:10px;overflow:hidden;margin:0}
+.chart-card:focus-within,.chart-card:hover{border-color:var(--action)}
+.card-body{padding:19px}.card-body h3{font:700 25px/1.2 "Nunito", sans-serif;margin:8px 0}.card-body a{text-decoration:none;color:var(--navy)}
+.card-body a::after{content:'';position:absolute;inset:0}.card-body p{margin:0}.mini-chart{height:160px;background:var(--wash);padding:8px;pointer-events:none}
+.editor-grid{display:grid;grid-template-columns:minmax(190px,1fr) minmax(0,2.4fr);gap:22px}
+.editor-stage{background:var(--wash);padding:clamp(10px,2vw,20px);border-radius:8px}
+.preview-toolbar{font-size:13px;margin-bottom:15px;flex-wrap:wrap}.preview-toolbar button{padding:6px 10px;background:transparent;color:var(--navy)}
+.preview-toolbar button[aria-pressed=true]{background:var(--navy);color:white}
+.preview{width:100%;margin:auto;background:white;overflow-wrap:anywhere}.preview.compact{max-width:360px}
+.preview h3{font:700 clamp(20px,2vw,30px)/1.15 "Nunito", sans-serif}.preview .plot{height:clamp(230px,32vw,340px)}
+.preview .scroll{max-height:300px}.preview summary{cursor:pointer;color:var(--action)}.preview details{padding-top:12px;border-top:1px solid var(--border)}
+@media(max-width:760px){.editor-grid{grid-template-columns:minmax(0,1fr)}.editor-stage{grid-row:1}.chart-card{max-width:none}}
+
+.workspace,.dataset-setup{padding:clamp(10px,2.6vw,32px) 0}
+.workspace-top,.workspace-section,.setup-actions{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.workspace-top h1,.dataset-setup h1{font-size:clamp(35px,4vw,50px);margin:0}
+.create-action{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.create-action span{font-size:19px;line-height:1}
+.workspace .library-search{padding:14px 0 22px;max-width:none;border-bottom:1px solid var(--border);margin:6px 0 22px}
+.workspace .library-search input{max-width:540px}
+.workspace-collections,.setup-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,1fr);gap:clamp(20px,3vw,42px);align-items:start}
+.workspace-section{justify-content:flex-start;margin:0 0 15px}.workspace-section h2{font-size:24px;margin:0}
+.workspace-section>span{font:600 12px "Nunito", sans-serif;color:var(--navy);background:var(--selection);padding:3px 8px;border-radius:5px}
+.workspace .chart-cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}
+.workspace .chart-card{max-width:none}.workspace .mini-chart{height:185px;padding:16px;background:var(--wash)}
+.dataset-list,.setup-form{border-radius:12px;border:1px solid var(--border);background:#fff}
+.dataset-list{padding:0 16px}
+.dataset-entry{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:start;gap:11px;padding:18px 0;color:var(--navy);text-decoration:none;overflow-wrap:anywhere}
+.dataset-entry+.dataset-entry{border-top:1px solid var(--border)}.dataset-entry:hover strong{text-decoration:underline}
+.table-icon{background:var(--support);border-radius:6px;text-align:center;padding:4px;font-size:21px;line-height:25px}
+.dataset-entry small,.rights-choice small{display:block;color:var(--muted);font-weight:400;margin:4px 0}
+.dataset-entry em{display:inline-block;font:600 11px "Nunito", sans-serif;color:var(--navy);background:var(--wash);border-radius:4px;padding:2px 6px}
+.dataset-setup h1{margin:18px 0 24px}
+.setup-form,.setup-guide{padding:clamp(18px,3vw,32px)}
+.setup-form fieldset{padding:0;border:0;margin:0 0 18px;min-width:0}
+.setup-form legend,.setup-guide h2{font:700 23px "Nunito", sans-serif;margin-bottom:8px}
+.rights-choice{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--border);border-radius:7px;padding:12px;cursor:pointer}
+.rights-choice:has(:checked){background:var(--selection);border-color:var(--action)}
+.rights-choice input{width:auto;margin:2px 0;accent-color:var(--action)}
+.setup-actions{justify-content:flex-end;border-top:1px solid var(--border);padding-top:16px}
+.setup-guide{background:var(--support);border-radius:12px}.setup-guide ol{margin:16px 0 0;padding-left:21px}
+.setup-guide li{padding-left:4px;margin:16px 0}.setup-guide li:last-child{margin-bottom:0}.setup-guide li span{display:block;font-size:14px;color:var(--muted);line-height:1.5;margin-top:4px}
+@media(max-width:720px){.workspace-collections,.setup-grid{grid-template-columns:minmax(0,1fr)}.workspace-top{flex-wrap:wrap}.workspace-section h2{font-size:22px}}
+
+.meta{background:var(--support);padding-inline:16px;color:var(--navy)}
+::selection{background:var(--selection);color:var(--navy)}
+
+table{font-variant-numeric:tabular-nums}
+
+.brand img{display:block;width:clamp(99px,13vw,125px);height:auto}
+.publisher-mark{width:162px;max-width:100%;display:block;margin:14px 0 10px}
+
+.account-form{width:min(100%,390px);margin:clamp(26px,6vh,64px) auto}
+.account-form h1{font-size:clamp(30px,4vw,36px);letter-spacing:-.025em}
+.account-intro{margin:10px 0 26px}
+.account-form input{min-height:44px}
+.account-form form>button{width:100%;margin:18px 0 0}
+.password-label{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.password-label label{margin-bottom:0}.password-label a,.account-links{font-size:14px}
+.account-links{margin-top:24px;padding-top:18px;border-top:1px solid var(--border)}
+.account-form label:has(+ #password-hint){margin-bottom:4px}
+
+body.account-motion{min-height:100svh;isolation:isolate;background:radial-gradient(ellipse at 35% 57%,#294d78,#172e50 54%,#10243e);color:#fff}
+.account-field{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.account-field i{position:absolute;width:var(--size);height:var(--size);border-radius:50%;background:#96c8f6;opacity:var(--alpha);animation:account-drift var(--period) ease-in-out var(--phase) infinite alternate}
+@keyframes account-drift{0%{transform:translate(0,0) scale(.86)}55%{transform:translate(var(--dx),var(--dy)) scale(1.15)}100%{transform:translate(var(--end-x),0) scale(.96)}}
+@keyframes account-trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes account-discover{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+body.account-motion header{background:transparent;border-bottom:1px solid #ffffff29}
+body.account-motion header .bar{height:72px;max-width:none;padding:0 6vw}
+body.account-motion .brand img{width:145px}
+body.account-motion .studio-link{color:#d3e5f6;font-weight:700}
+body.account-motion .studio-link:hover{color:#fff}
+body.account-motion .studio-link:focus-visible{outline-color:#96c8f6}
+body.account-motion main{width:min(1160px,89%);max-width:none;min-height:calc(100svh - 72px);margin:0 auto;padding:42px 0;display:grid;grid-template-columns:1.12fr 1fr;gap:clamp(28px,6vw,100px);align-items:center}
+.account-art{color:#fff}
+.account-art h2{font-size:clamp(33px,3.2vw,48px);line-height:1.07;letter-spacing:-.035em;margin:0;max-width:17ch}
+.account-art svg{display:block;width:min(78%,330px);height:clamp(150px,24vh,215px);margin:24px 0}
+.account-art .trace{animation:account-trace 1.8s cubic-bezier(.3,.05,.25,1) both;animation-delay:var(--delay)}
+.account-art .finding{animation:account-discover .65s 2.8s both;transform-origin:center;transform-box:fill-box}
+.account-art-footer{display:flex;align-items:flex-end;gap:18px;justify-content:space-between}
+.account-art-footer p{margin:0;color:#d3e5f6;font-size:15px;max-width:38ch;line-height:1.45}
+body.account-motion .account-form{width:100%;margin:0;padding:clamp(26px,4.5vw,70px);background:#fff;color:var(--navy);border-radius:16px;box-shadow:0 18px 65px #07192d46;display:flex;flex-direction:column;justify-content:center}
+body.account-motion .account-form h1{font-size:clamp(30px,3vw,40px);line-height:1.1;letter-spacing:-.035em;margin:0}
+body.account-motion .account-intro{color:#526478;margin:10px 0 28px;font-size:16px}
+body.account-motion .account-form .notice,body.account-motion .account-form .error{margin:0 0 18px;color:var(--navy);font-size:14px}
+body.account-motion .account-form .notice p,body.account-motion .account-form .error p{margin:0;color:var(--navy)}
+body.account-motion .account-form label{font-weight:700;font-size:14px;margin:0}
+body.account-motion .account-form input{min-height:44px;border:1px solid #a3b2c1;border-radius:7px;margin:6px 0 16px}
+body.account-motion .account-form .password-label{align-items:center}
+body.account-motion .account-form .password-label a{font-weight:700;text-decoration:none}
+body.account-motion .account-form .password-label a:hover{text-decoration:underline}
+body.account-motion .account-form form>button{border-radius:7px;padding:12px;font-weight:700;margin:4px 0 0}
+body.account-motion .account-links{margin-top:22px;padding-top:18px;border-top:1px solid #d7e0eb;color:#274472}
+body.account-motion .account-links a{font-weight:700;text-decoration:none}
+body.account-motion .account-links a:hover{text-decoration:underline}
+@media(prefers-reduced-motion:reduce){.account-art .trace,.account-art .finding,.account-field i{animation:none!important}}
+@media(max-width:710px){body.account-motion header .bar{height:60px}body.account-motion main{width:min(89%,480px);min-height:calc(100svh - 60px);grid-template-columns:1fr;gap:30px;padding:28px 0}body.account-motion .account-form{grid-row:1}.account-art svg{max-height:180px}.account-art h2{font-size:30px;max-width:20ch}.account-art-footer{flex-wrap:wrap}}

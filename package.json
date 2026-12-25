@@ -1,0 +1,1 @@
+{"name":"dataplex-studio","private":true,"type":"module","scripts":{"build":"vite build","dev":"vite"},"dependencies":{"echarts":"^6.0.0","vue":"^3.5.0"},"devDependencies":{"vite":"^7.2.0","laravel-vite-plugin":"^2.0.0","typescript":"^5.9.0"}}
